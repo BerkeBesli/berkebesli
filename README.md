@@ -1,6 +1,6 @@
 # Hello, I'm Berke Beşli 👋
 
-I'm a newly graduated engineer that is aspiring to become a developer, based in Istanbul, Turkey, building a strong technical foundation in global IT operations while pursuing a deep, hands-on interest in Data Science and Machine Learning.
+I'm a newly graduated engineer that is aspiring to become a developer, based in Istanbul, Turkey, building a strong technical foundation in coding while pursuing a hands-on interest in Data Science and Machine Learning.
 
 I'm passionate about engineering end-to-end pipelines with Python, building predictive models with libraries like Scikit-Learn and XGBoost, and mastering generative AI tools.
 
