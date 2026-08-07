@@ -16,7 +16,8 @@ I'm passionate about engineering end-to-end pipelines with Python, building pred
 
 #### Programming & Libraries
 - Python
-- SQL
+- C#
+- MS SQL
 - Pandas
 - NumPy
 - Scikit-Learn
@@ -25,15 +26,9 @@ I'm passionate about engineering end-to-end pipelines with Python, building pred
 
 #### Deployment & Tools
 - REST APIs
-- Streamlit
+- Kubernetes
 - Docker
 - Git / GitHub
-
-#### IT Systems & Support
-- Microsoft 365 Administration
-- Windows & macOS Deployment
-- Tier 1 Helpdesk Support
-- IT Asset Management
 
 ---
 
