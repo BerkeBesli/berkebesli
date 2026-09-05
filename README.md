@@ -14,7 +14,7 @@ I'm passionate about engineering end-to-end pipelines with Python, building pred
 
 ---------
 
-## 🛠️ Skills & Technologies
+## 🛠️ Skills
 
 #### Data Science & Machine Learning
 - Predictive Modeling
